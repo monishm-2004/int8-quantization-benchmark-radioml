@@ -1,4 +1,4 @@
-INT8 Quantization of Modulation Classifiers (RadioML 2016.10A)
+#INT8 Quantization of Modulation Classifiers (RadioML 2016.10A)
 
 Measures what INT8 post-training quantization does to accuracy and CPU latency for two small modulation classifiers, using PyTorch → ONNX → ONNX Runtime on a laptop CPU.
 
